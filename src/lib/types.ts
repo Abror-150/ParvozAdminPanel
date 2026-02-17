@@ -2,7 +2,7 @@ export interface User {
   id: string;
   fullName: string;
   phone: string;
-  createdAt: string;
+  createdAt?: string;
 }
 
 export interface CompanyStats {
@@ -18,7 +18,7 @@ export interface Service {
   title: string;
   description: string;
   icon: string;
-  createdAt: string;
+  createdAt?: string;
 }
 
 export interface Order {
@@ -27,17 +27,21 @@ export interface Order {
   phone: string;
   message: string;
   serviceId: string;
-  serviceName: string;
-  createdAt: string;
+  createdAt?: string;
+
+  service: {
+    id: string;
+    title: string;
+  };
 }
 
 export interface Project {
   id: string;
   title: string;
-  imageUrl: string;
+  image: string;
   url: string;
   type: "WEB" | "MOBILE";
-  createdAt: string;
+  createdAt?: string;
 }
 
 export interface ContactMessage {
@@ -46,5 +50,5 @@ export interface ContactMessage {
   phoneNumber: string;
   service: string;
   message: string;
-  createdAt: string;
+  createdAt?: string;
 }

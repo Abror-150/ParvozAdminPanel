@@ -15,7 +15,7 @@ import { cn } from "@/lib/utils";
 
 const navItems = [
   { title: "Boshqaruv paneli", path: "/", icon: LayoutDashboard },
-  { title: "Foydalanuvchilar", path: "/users", icon: Users },
+  // { title: "Foydalanuvchilar", path: "/users", icon: Users },
   { title: "Kompaniya statistikasi", path: "/company-stats", icon: BarChart3 },
   { title: "Xizmatlar", path: "/services", icon: Briefcase },
   { title: "Buyurtmalar", path: "/orders", icon: ShoppingCart },
